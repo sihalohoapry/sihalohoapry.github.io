@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - POSse - POS Sederhana</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 24px 16px;
+            background-color: #f9fafb;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+        h1 {
+            color: #111827;
+            margin-top: 0;
+            font-size: 26px;
+        }
+        h2 {
+            color: #1f2937;
+            font-size: 18px;
+            margin-top: 24px;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 6px;
+        }
+        p, li {
+            font-size: 15px;
+            color: #4b5563;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        .updated {
+            font-size: 13px;
+            color: #6b7280;
+            margin-bottom: 24px;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            margin-top: 32px;
+            font-size: 13px;
+            color: #9ca3af;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Terms of Service</h1>
+        <p class="updated">Last updated: December 18, 2026</p>
+
+        <p>Welcome to <strong>POSse - POS Sederhana</strong> ("the App"). By downloading, installing, or using the App, you agree to be bound by these Terms of Service ("Terms"). If you do not agree with these Terms, please do not use the App.</p>
+
+        <h2>1. Use of the App</h2>
+        <p>POSse - POS Sederhana is a point-of-sale (POS) and inventory management application designed to help users record sales transactions, scan product barcodes, and view business reports. You agree to use the App only for lawful purposes and in compliance with all applicable laws and regulations.</p>
+
+        <h2>2. Local Data Storage &amp; Responsibility</h2>
+        <p>All product, inventory, and transaction data you enter into the App are stored locally on your device. Because we do not store your business data on remote servers, you are solely responsible for maintaining the security of your device and backing up your data. We are not liable for any data loss caused by device damage, uninstallation, clearing app data, or other unforeseen events.</p>
+
+        <h2>3. Camera Permission</h2>
+        <p>The App requests access to your device's camera solely for the purpose of scanning product barcodes during cashier and inventory operations. The App does not capture, store, or transmit photos or videos.</p>
+
+        <h2>4. Advertisements (Google AdMob)</h2>
+        <p>The free version of the App displays advertisements provided by Google AdMob. By using the free version, you acknowledge that third-party advertising networks may use device identifiers to serve and measure ads in accordance with Google's policies and our Privacy Policy.</p>
+
+        <h2>5. Subscriptions &amp; Payments (Google Play Billing)</h2>
+        <ul>
+            <li>The App offers an optional annual subscription (<strong>Ad-Free / Pro</strong>) priced at Rp20,000/year (or the equivalent in your local currency as determined by Google Play).</li>
+            <li>All payments are processed securely through <strong>Google Play Billing</strong>.</li>
+            <li>Subscriptions automatically renew unless canceled at least 24 hours before the end of the current billing period via your Google Play Store account settings.</li>
+            <li>Refunds and subscription management are governed by Google Play's policies.</li>
+            <li>If you reinstall the App or switch devices using the same Google account, you can restore your active Pro status automatically or by using the <strong>Restore</strong> button in Settings.</li>
+        </ul>
+
+        <h2>6. Intellectual Property</h2>
+        <p>The App, including its design, code, logo, and original content, is owned by the developer and protected by applicable intellectual property laws. You may not copy, modify, reverse engineer, or distribute the App without prior written permission.</p>
+
+        <h2>7. Disclaimer &amp; Limitation of Liability</h2>
+        <p>The App is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind. To the fullest extent permitted by law, the developer shall not be liable for any indirect, incidental, or consequential damages arising from your use of the App, including errors in financial calculations or loss of business records.</p>
+
+        <h2>8. Changes to These Terms</h2>
+        <p>We reserve the right to update or modify these Terms from time to time. Any changes will be posted on this page with an updated revision date. Continued use of the App after changes are posted constitutes your acceptance of the revised Terms.</p>
+
+        <h2>9. Contact Us</h2>
+        <p>If you have any questions about these Terms of Service, please contact us at:</p>
+        <p><strong>Email:</strong> <a href="mailto:madonaapry@gmail.com">madonaapry@gmail.com</a></p>
+    </div>
+
+    <footer>
+        &copy; 2026 POSse - POS Sederhana. All rights reserved.
+    </footer>
+</body>
+</html>
